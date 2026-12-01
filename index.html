@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidad de YShabit</title>
+<meta name="description" content="Política de privacidad de la app YShabit para Android: tus datos se guardan solo en tu móvil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<style>
+/* VOICE: formal y tranquilo, un documento legal bien compuesto, sin adornos.
+   IDEA: la ficha de un móvil: todo lo tuyo dentro de la pantalla, nada que salga hacia fuera.
+   PICTURE: un móvil con tus datos dentro y un servidor tachado que no existe.
+   COLOUR and TYPE: el azul noche y el hielo de YShabit; Plus Jakarta Sans para títulos, Inter para el texto.
+   LAYOUT: conclusión y dibujo arriba, índice en una fila y secciones en una columna de lectura. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f6f8fc,#0b0e26);--card:light-dark(#ffffff,#141842);--ink:light-dark(#141936,#e9eefb);
+  --mut:light-dark(#4b5374,#aab5d4);--line:light-dark(#dce3f1,#272c58);--acc:light-dark(#2b5cc2,#9ec1ff);
+  --soft:light-dark(#e8effc,#1b2156);--no:light-dark(#b4344b,#ff8fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{padding:clamp(32px,5vw,64px) 0 clamp(20px,3vw,32px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1,h2{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.2;font-weight:700;margin:0 0 10px}
+.meta{color:var(--mut);font-size:14px;margin:12px 0 22px}
+.lead{font-size:19px;line-height:1.5;margin:0}
+.lead b{color:var(--acc)}
+.fig{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:13.5px;color:var(--mut);margin-top:8px;text-align:center}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin-bottom:8px;scrollbar-width:thin}
+nav.scroll a{flex:none;font-size:14px;text-decoration:none;color:var(--ink);background:var(--soft);padding:8px 14px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+nav.scroll a:hover{color:var(--acc)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+main section{padding:28px 0;border-bottom:1px solid var(--line)}
+main section:last-child{border-bottom:0}
+main p,main li{max-width:70ch}
+main p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2em}
+li{margin:4px 0}
+.no li::marker{content:"✕  ";color:var(--no);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 14px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:13.5px;color:var(--mut);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+.where{white-space:nowrap;color:var(--acc);font-weight:600}
+.note{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:15px;max-width:70ch}
+footer{color:var(--mut);font-size:14px;padding:28px 0 48px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.2em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;white-space:normal;color:var(--mut);font-weight:500;font-size:12.5px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pulse{50%{opacity:.55}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="hero">
+    <div>
+      <h1>Política de privacidad de YShabit</h1>
+      <p class="meta">Última actualización: 1 de diciembre de 2026 · App YShabit para Android</p>
+      <p class="lead">YShabit guarda todo lo que apuntas <b>solo en tu móvil</b>. No tiene cuentas ni servidores, no muestra anuncios y no lleva analítica ni rastreadores. El desarrollador no recibe, no ve, no vende y no comparte ninguno de tus datos.</p>
+    </div>
+    <figure class="fig" aria-label="Tus datos se quedan dentro del móvil; YShabit no tiene servidores">
+      <svg viewBox="0 0 420 300" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a6e"/><stop offset="1" stop-color="#0d1030"/></linearGradient>
+        </defs>
+        <ellipse cx="118" cy="284" rx="82" ry="9" fill="currentColor" opacity=".08"/>
+        <rect x="42" y="14" width="152" height="266" rx="26" fill="#0b0e26" stroke="#3a4182" stroke-width="2"/>
+        <rect x="52" y="34" width="132" height="230" rx="16" fill="url(#scr)"/>
+        <rect x="98" y="22" width="40" height="5" rx="2.5" fill="#3a4182"/>
+        <g font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e9eefb">
+          <g><rect x="62" y="48" width="112" height="26" rx="9" fill="#9ec1ff" opacity=".2"/><text x="72" y="65">Tareas y horarios</text></g>
+          <g><rect x="62" y="80" width="112" height="26" rx="9" fill="#6fc3df" opacity=".2"/><text x="72" y="97">Entrenos y tests</text></g>
+          <g><rect x="62" y="112" width="112" height="26" rx="9" fill="#b4a5f5" opacity=".22"/><text x="72" y="129">Estudio y retos</text></g>
+          <g><rect x="62" y="144" width="112" height="26" rx="9" fill="#f0a6ca" opacity=".22"/><text x="72" y="161">Medicación</text></g>
+          <g><rect x="62" y="176" width="112" height="26" rx="9" fill="#5be3a8" opacity=".2"/><text x="72" y="193">Ciudad y personaje</text></g>
+        </g>
+        <g transform="translate(118 236)"><circle r="15" fill="#5be3a8" opacity=".18" class="pulse"/><path d="M-6 0 l4 5 l9 -10" fill="none" stroke="#5be3a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <path d="M206 148 H282" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6"/>
+        <g transform="translate(244 148)"><circle r="13" fill="var(--card,#fff)" stroke="#ff6b85" stroke-width="2"/><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#ff6b85" stroke-width="2.4" stroke-linecap="round"/></g>
+        <g transform="translate(300 96)" opacity=".55">
+          <rect width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="38" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="76" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="15" r="3" fill="currentColor"/><circle cx="16" cy="53" r="3" fill="currentColor"/><circle cx="16" cy="91" r="3" fill="currentColor"/>
+          <path d="M-6 -8 L98 114" stroke="#ff6b85" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <text x="346" y="236" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="currentColor" opacity=".75">Servidores de YShabit:</text>
+        <text x="346" y="254" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="currentColor">no hay</text>
+      </svg>
+      <figcaption>Todo se queda en el móvil. No hay ningún sitio al que enviarlo.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Secciones">
+  <a href="#responsable">Responsable</a>
+  <a href="#datos">Qué se guarda</a>
+  <a href="#no-hace">Lo que no hace</a>
+  <a href="#permisos">Permisos</a>
+  <a href="#copias">Copias de seguridad</a>
+  <a href="#enlaces">Enlaces</a>
+  <a href="#derechos">Tus derechos</a>
+  <a href="#menores">Menores</a>
+  <a href="#seguridad">Seguridad</a>
+  <a href="#cambios">Cambios</a>
+</nav>
+
+<main>
+  <section id="responsable">
+    <h2>Quién es el responsable</h2>
+    <p>YShabit la publica en Google Play el desarrollador que aparece en su ficha de la tienda. Para cualquier pregunta sobre privacidad, escribe al correo de contacto de esa ficha.</p>
+    <p>Como YShabit no recoge datos, el desarrollador no trata datos personales de quien usa la app. Lo que apuntas lo guarda y lo maneja tu propio móvil.</p>
+  </section>
+
+  <section id="datos">
+    <h2>Qué guarda la app en tu móvil</h2>
+    <p>Para funcionar, YShabit guarda en el almacenamiento privado de la app, dentro de tu móvil, lo siguiente:</p>
+    <table class="stack">
+      <thead><tr><th>Dato</th><th>Para qué sirve</th><th>Dónde está</th></tr></thead>
+      <tbody>
+        <tr><td>Nombre o apodo, sexo y personaje elegido</td><td>Llamarte por tu nombre. El sexo solo elige las marcas del baremo de Policía.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Programa, nivel, días de entreno, molestias de rodillas o artritis y resultados de tus tests</td><td>Preparar tus sesiones y calcular tus ritmos y tus notas.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Horarios (despertar, dormir, aseo, estudio), tareas y lo que vas cumpliendo</td><td>Colocar tu día en la línea del tiempo y darte puntos.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Plan de la semana y tus propios planes (lo que escribes y a qué hora)</td><td>Dejar tus días organizados con antelación y avisarte antes de cada cosa.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Tus hábitos propios (nombre, días, hora, versión mínima) y sus rachas</td><td>Ponerlos en tu día, darte sus puntos y avisarte si lo pides.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Modo descanso: el motivo que eliges (enfermedad, vacaciones u otro) y sus fechas</td><td>Que esos días no resten puntos ni rompan tus rachas, y pausar los avisos de tareas. La medicación y los recordatorios siguen avisando.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Sueño: la hora a la que te acuestas y te levantas, si la apuntas</td><td>Darte puntos por dormir bien y contar tus noches seguidas. Se borra sola a los 90 días.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Exámenes, temas y notas</td><td>Repartir el estudio hasta cada examen.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>El hábito que quieres quitar y lo que apuntas de él (cuándo, dónde y cómo te sentías)</td><td>El reto de 66 días y tu plan para cuando te pase.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Medicamentos (nombre, dosis, horas, días, notas y cuántos te quedan) y tomas marcadas</td><td>Avisarte a la hora, que no repitas una toma y recordarte que repongas.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Avisos: tus recordatorios (lo que escribes, la hora y los días) y qué avisos quieres (tareas, hora de dormir)</td><td>Avisarte de lo que tú eliges y a la hora que eliges.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Progreso del juego: ciudad, puntos, logros y mascota</td><td>El juego.</td><td class="where">Tu móvil</td></tr>
+        <tr><td>Copia de seguridad: el día de la última copia y si quieres el recordatorio de los domingos</td><td>Decirte cuándo guardaste la última y recordártelo. La copia en sí la guardas tú donde elijas.</td><td class="where">Tu móvil</td></tr>
+      </tbody>
+    </table>
+    <p>Algunos de estos datos son de salud (la medicación, las molestias, el sueño y tu forma física). La app solo guarda lo que tú apuntas: no mide tu sueño ni lo valora como un médico. Por eso YShabit no los envía a ningún sitio. Las preguntas de salud del principio no se guardan: solo sirven para enseñarte un aviso en ese momento.</p>
+    <p>Los datos se quedan en tu móvil hasta que los borras desde la app o la desinstalas.</p>
+  </section>
+
+  <section id="no-hace">
+    <h2>Lo que YShabit no hace</h2>
+    <ul class="no">
+      <li>No te pide crear una cuenta ni iniciar sesión.</li>
+      <li>No envía tus datos a ningún servidor: no tiene servidores.</li>
+      <li>No muestra anuncios ni lleva analítica, informes de fallos ni herramientas de terceros que recojan datos.</li>
+      <li>No vende, no alquila y no comparte tus datos con nadie.</li>
+      <li>No usa tu ubicación, la cámara, el micrófono, tus contactos ni Health Connect.</li>
+      <li>No usa lo que apuntas para hacerte un perfil ni para entrenar inteligencia artificial.</li>
+    </ul>
+  </section>
+
+  <section id="permisos">
+    <h2>Permisos del móvil</h2>
+    <table class="stack">
+      <thead><tr><th>Permiso</th><th>Para qué lo usa YShabit</th></tr></thead>
+      <tbody>
+        <tr><td>Notificaciones</td><td>Avisarte de tus tareas y tus planes, tus tomas de medicación, los descansos del entreno y, si lo pides, la hora de dormir. Los avisos se crean en el propio móvil.</td></tr>
+        <tr><td>Alarmas y recordatorios (opcional)</td><td>Que esos avisos lleguen a su hora exacta. Lo activas tú desde la app, si quieres.</td></tr>
+        <tr><td>Ejecutar al iniciar</td><td>Volver a programar los avisos cuando reinicias el móvil.</td></tr>
+        <tr><td>Vibración y mantener activo</td><td>Vibrar con los avisos y que lleguen aunque la pantalla esté apagada.</td></tr>
+        <tr><td>Acceso a internet</td><td>Viene en la base técnica de la app. YShabit no lo usa para enviar ni para recibir tus datos.</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Por defecto, los avisos de medicación no dicen qué medicamento es (modo discreto). Si lo desactivas en Salud, el aviso enseña el nombre y la dosis, también con el móvil bloqueado, salvo que ocultes el contenido de las notificaciones en los ajustes de Android.</p>
+  </section>
+
+  <section id="copias">
+    <h2>Copias de seguridad</h2>
+    <p>Si tienes activada la copia de seguridad de Google en tu móvil, Android puede incluir los datos de YShabit en la copia de tu cuenta de Google para recuperarlos en un móvil nuevo. Esa copia la gestiona Google según sus propias condiciones y su política de privacidad; el desarrollador de YShabit no tiene acceso a ella. Puedes desactivarla en los ajustes de Android, en el apartado de copia de seguridad.</p>
+    <p>Desde Perfil › Copia de seguridad puedes <b>guardar una copia en un archivo</b> (yshabit-copia-AAAA-MM-DD.json) o copiarla como texto. Al guardarla, Android te enseña su hoja de compartir y <b>tú eliges dónde la guardas</b>: en Archivos, en tu Google Drive, enviándotela por correo… La copia lleva todos tus datos, también la medicación: guárdala en un sitio que solo veas tú. YShabit no la sube a ningún sitio, no la ve el desarrollador y, una vez guardada, queda en tus manos y se rige por las condiciones del sitio que elijas.</p>
+    <p>Para cargarla, eliges tú el archivo desde la app. Antes de cargarla, la app comprueba que es una copia de YShabit y te pide confirmación, porque sustituye los datos que tengas. Si quieres, la app te lo recuerda los domingos a las 20:00 con un aviso del propio móvil; lo puedes apagar.</p>
+  </section>
+
+  <section id="enlaces">
+    <h2>Enlaces a otras webs</h2>
+    <p>Algunos botones abren webs en tu navegador: la búsqueda de vídeos de cada ejercicio en YouTube, las bases oficiales de Policía en el BOE y en la web del Ministerio del Interior, y la ayuda de dontkillmyapp.com para que los avisos no se retrasen en tu marca de móvil. Al abrirlas sales de YShabit, y se aplican las condiciones y la política de privacidad de esas webs.</p>
+  </section>
+
+  <section id="derechos">
+    <h2>Tus derechos y cómo borrar tus datos</h2>
+    <ul>
+      <li><b>Ver y llevarte tus datos:</b> en Perfil › Copia de seguridad, «Guardar copia en un archivo» (o copiarla como texto).</li>
+      <li><b>Borrarlo todo:</b> en Perfil, «Borrar todo». Desinstalar la app también borra sus datos del móvil.</li>
+      <li><b>Corregirlos:</b> cambia lo que quieras desde la propia app.</li>
+    </ul>
+    <p>Como el desarrollador no tiene tus datos, no puede consultarlos, corregirlos ni borrarlos por ti: todo eso lo controlas tú desde la app. Si tienes cualquier duda, escribe al correo de contacto de la ficha de Google Play. Si crees que algo no cumple la normativa de protección de datos, puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a> (www.aepd.es).</p>
+  </section>
+
+  <section id="menores">
+    <h2>Menores</h2>
+    <p>YShabit está pensada para mayores de 13 años. No recoge datos de nadie, tampoco de menores. Si eres menor de edad, úsala con conocimiento de tu madre, tu padre o tu tutor.</p>
+  </section>
+
+  <section id="seguridad">
+    <h2>Seguridad</h2>
+    <p>Los datos están en el espacio privado que Android da a cada app, que otras apps no pueden leer. Quien tenga tu móvil desbloqueado sí puede abrir YShabit, así que protégelo con bloqueo de pantalla.</p>
+  </section>
+
+  <section id="cambios">
+    <h2>Cambios en esta política</h2>
+    <p>Si esta política cambia, se actualizará la fecha de arriba. Si el cambio es importante, la app te lo enseñará antes de seguir.</p>
+    <p>Dentro de la app tienes este texto, junto con los avisos de salud, en Perfil, «Privacidad y avisos».</p>
+  </section>
+</main>
+
+<footer>YShabit · Política de privacidad · 1 de diciembre de 2026</footer>
+</div>
+</body>
+</html>
