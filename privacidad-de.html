@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz bei YShabit</title>
+<meta name="description" content="Datenschutzerklärung der App YShabit für Android: Deine Daten werden nur auf deinem Handy gespeichert.">
+<style>
+/* VOICE: formal y tranquilo, un documento legal bien compuesto, sin adornos.
+   IDEA: la ficha de un móvil: todo lo tuyo dentro de la pantalla, nada que salga hacia fuera.
+   PICTURE: un móvil con tus datos dentro y un servidor tachado que no existe.
+   COLOUR and TYPE: el azul noche y el hielo de YShabit; Plus Jakarta Sans para títulos, Inter para el texto.
+   LAYOUT: conclusión y dibujo arriba, índice en una fila y secciones en una columna de lectura. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f6f8fc,#0b0e26);--card:light-dark(#ffffff,#141842);--ink:light-dark(#141936,#e9eefb);
+  --mut:light-dark(#4b5374,#aab5d4);--line:light-dark(#dce3f1,#272c58);--acc:light-dark(#2b5cc2,#9ec1ff);
+  --soft:light-dark(#e8effc,#1b2156);--no:light-dark(#b4344b,#ff8fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{padding:clamp(32px,5vw,64px) 0 clamp(20px,3vw,32px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1,h2{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.2;font-weight:700;margin:0 0 10px}
+.meta{color:var(--mut);font-size:14px;margin:12px 0 22px}
+.lead{font-size:19px;line-height:1.5;margin:0}
+.lead b{color:var(--acc)}
+.fig{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:13.5px;color:var(--mut);margin-top:8px;text-align:center}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin-bottom:8px;scrollbar-width:thin}
+nav.scroll a{flex:none;font-size:14px;text-decoration:none;color:var(--ink);background:var(--soft);padding:8px 14px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+nav.scroll a:hover{color:var(--acc)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+main section{padding:28px 0;border-bottom:1px solid var(--line)}
+main section:last-child{border-bottom:0}
+main p,main li{max-width:70ch}
+main p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2em}
+li{margin:4px 0}
+.no li::marker{content:"✕  ";color:var(--no);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 14px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:13.5px;color:var(--mut);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+.where{white-space:nowrap;color:var(--acc);font-weight:600}
+.note{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:15px;max-width:70ch}
+footer{color:var(--mut);font-size:14px;padding:28px 0 48px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.2em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;white-space:normal;color:var(--mut);font-weight:500;font-size:12.5px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pulse{50%{opacity:.55}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="hero">
+    <div>
+      <h1>Datenschutzerklärung von YShabit</h1>
+      <p class="meta">Zuletzt aktualisiert: 12. Dezember 2026 · App YShabit für Android</p>
+      <p class="meta idiomas"><a href="./" hreflang="es" lang="es">Español</a> · <a href="privacidad-pt.html" hreflang="pt" lang="pt">Português</a> · <a href="privacidad-fr.html" hreflang="fr" lang="fr">Français</a> · <a href="privacidad-it.html" hreflang="it" lang="it">Italiano</a> · <b>Deutsch</b><br><i>Übersetzung: Im Zweifel gilt die spanische Fassung.</i></p>
+      <p class="lead">YShabit speichert alles, was du einträgst, <b>nur auf deinem Handy</b>. Es gibt keine Konten und keine Server, keine Werbung und weder Analyse-Tools noch Tracker. Der Entwickler erhält keine Daten aus der App: nur deine E-Mail-Adresse, wenn du ihm schreibst (zum Beispiel, um über Premium informiert zu werden). Nichts wird verkauft oder weitergegeben.</p>
+    </div>
+    <figure class="fig" aria-label="Deine Daten bleiben im Handy; YShabit hat keine Server">
+      <svg viewBox="0 0 420 300" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a6e"/><stop offset="1" stop-color="#0d1030"/></linearGradient>
+        </defs>
+        <ellipse cx="118" cy="284" rx="82" ry="9" fill="currentColor" opacity=".08"/>
+        <rect x="42" y="14" width="152" height="266" rx="26" fill="#0b0e26" stroke="#3a4182" stroke-width="2"/>
+        <rect x="52" y="34" width="132" height="230" rx="16" fill="url(#scr)"/>
+        <rect x="98" y="22" width="40" height="5" rx="2.5" fill="#3a4182"/>
+        <g font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e9eefb">
+          <g><rect x="62" y="48" width="112" height="26" rx="9" fill="#9ec1ff" opacity=".2"/><text x="72" y="65">Aufgaben und Zeiten</text></g>
+          <g><rect x="62" y="80" width="112" height="26" rx="9" fill="#6fc3df" opacity=".2"/><text x="72" y="97">Training und Tests</text></g>
+          <g><rect x="62" y="112" width="112" height="26" rx="9" fill="#b4a5f5" opacity=".22"/><text x="72" y="129">Lernen, Challenges</text></g>
+          <g><rect x="62" y="144" width="112" height="26" rx="9" fill="#f0a6ca" opacity=".22"/><text x="72" y="161">Erinnerungen</text></g>
+          <g><rect x="62" y="176" width="112" height="26" rx="9" fill="#5be3a8" opacity=".2"/><text x="72" y="193">Stadt und Charakter</text></g>
+        </g>
+        <g transform="translate(118 236)"><circle r="15" fill="#5be3a8" opacity=".18" class="pulse"/><path d="M-6 0 l4 5 l9 -10" fill="none" stroke="#5be3a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <path d="M206 148 H282" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6"/>
+        <g transform="translate(244 148)"><circle r="13" fill="var(--card,#fff)" stroke="#ff6b85" stroke-width="2"/><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#ff6b85" stroke-width="2.4" stroke-linecap="round"/></g>
+        <g transform="translate(300 96)" opacity=".55">
+          <rect width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="38" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="76" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="15" r="3" fill="currentColor"/><circle cx="16" cy="53" r="3" fill="currentColor"/><circle cx="16" cy="91" r="3" fill="currentColor"/>
+          <path d="M-6 -8 L98 114" stroke="#ff6b85" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <text x="346" y="236" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="currentColor" opacity=".75">Server von YShabit:</text>
+        <text x="346" y="254" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="currentColor">keine</text>
+      </svg>
+      <figcaption>Alles bleibt im Handy. Es gibt keinen Ort, wohin es gesendet werden könnte.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Abschnitte">
+  <a href="#responsable">Verantwortlicher</a>
+  <a href="#datos">Was gespeichert wird</a>
+  <a href="#no-hace">Was sie nicht tut</a>
+  <a href="#premium">Premium und Zahlungen</a>
+  <a href="#permisos">Berechtigungen</a>
+  <a href="#copias">Sicherungen</a>
+  <a href="#enlaces">Links</a>
+  <a href="#derechos">Deine Rechte</a>
+  <a href="#menores">Minderjährige</a>
+  <a href="#seguridad">Sicherheit</a>
+  <a href="#cambios">Änderungen</a>
+</nav>
+
+<main>
+  <section id="responsable">
+    <h2>Wer verantwortlich ist</h2>
+    <p>Verantwortlich für die App ist <b>Sergio García Afonso</b>, der sie bei Google Play unter dem Entwicklernamen „YShabit“ veröffentlicht. Bei Fragen zum Datenschutz schreib an <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>.</p>
+    <p>YShabit erhebt keine Daten: Was du einträgst, speichert und verarbeitet dein eigenes Handy. Der Verantwortliche verarbeitet personenbezogene Daten nur, wenn du ihm per E-Mail schreibst, zum Beispiel um dich für den Premium-Hinweis anzumelden oder etwas zu fragen (siehe <a href="#premium">Premium und Zahlungen</a>).</p>
+    <p><b>Wenn du uns schreibst, um eine Idee vorzuschlagen, einen Fehler zu melden oder etwas zu fragen</b> (zum Beispiel über Profil › Hilf mir, YShabit zu verbessern), sendet die App nichts: Sie öffnet deine E-Mail-App mit einer angefangenen Nachricht, und du entscheidest, was du schreibst und ob du es abschickst. Wenn du es abschickst, erhalten wir deine Adresse und was du erzählst, und nutzen es nur, um dir zu antworten und die App zu verbessern (Rechtsgrundlage: deine Einwilligung, die du mit dem Schreiben gibst; Art. 6 Abs. 1 lit. a DSGVO). Wir geben es niemandem weiter, verknüpfen es mit nichts aus der App und löschen es, wenn es für die Antwort nicht mehr nötig ist, oder früher, wenn du es verlangst. Es wird im Gmail-Konto des Verantwortlichen gespeichert, wie unter <a href="#premium">Premium und Zahlungen</a> erklärt. Wenn du jünger als 14 bist, bitte deine Mutter, deinen Vater oder deinen Vormund, uns zu schreiben. Du musst uns nichts über deine Gesundheit erzählen.</p>
+  </section>
+
+  <section id="datos">
+    <h2>Was die App auf deinem Handy speichert</h2>
+    <p>Damit sie funktioniert, speichert YShabit im privaten Speicher der App auf deinem Handy Folgendes:</p>
+    <table class="stack">
+      <thead><tr><th>Daten</th><th>Wofür</th><th>Wo</th></tr></thead>
+      <tbody>
+        <tr><td>Name oder Spitzname und gewählter Charakter</td><td>Dich mit deinem Namen ansprechen und deinen Charakter zeichnen.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Level, Trainingstage, ob du ein Gym hast, ob dir Knie oder andere Gelenke wehtun, und die Gewichte und Wiederholungen, die du einträgst</td><td>Deine Einheiten vorbereiten und dir sagen, wann du das Gewicht steigern kannst.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Zeiten (Aufstehen, Schlafen, Hygiene, Lernen), Aufgaben und was du erledigst</td><td>Deinen Tag in die Zeitleiste einplanen und dir Punkte geben.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Wochenplan und deine eigenen Pläne (was du schreibst und um welche Uhrzeit)</td><td>Deine Tage im Voraus planen und dich vor jeder Sache erinnern.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Deine eigenen Gewohnheiten (Name, Tage, Uhrzeit, Minimalversion) und ihre Serien</td><td>Sie in deinen Tag einplanen, dir ihre Punkte geben und dich erinnern, wenn du willst.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Ruhemodus: der Grund, den du wählst (Krankheit, Urlaub oder anderes), und die Daten</td><td>Damit diese Tage keine Punkte abziehen und deine Serien nicht brechen, und um Aufgaben-Hinweise zu pausieren. Erinnerungen kommen weiterhin.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Schlaf: wann du ins Bett gehst und aufstehst, wenn du es einträgst</td><td>Dir Punkte geben, wenn du 7 bis 9 Stunden schläfst (und ein paar abziehen, wenn du weniger als 7 schläfst), und deine Nächte in Folge zählen. Jede Nacht wird nach 90 Tagen automatisch gelöscht.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Meditieren: die Minuten, die du täglich meditierst, und die laufende Meditation</td><td>Dir deine Woche zeigen, dir die Geist-Punkte geben und dich am Ende benachrichtigen.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Sportpakete (Fußball, Wasserball, Basketball und Leichtathletik), wenn du sie aktivierst: dass du bestätigt hast, mindestens 18 Jahre alt zu sein, deine Position (in der Leichtathletik deine Disziplinen und die Tage mit zwei Einheiten; im Fußball die Trainingstage mit deiner Mannschaft, an denen du zusätzlich allein trainierst), dein Level, wo du trainierst (ob du ein Becken hast, oder ob du Krafttraining zu Hause oder im Gym machst), deine Trainings- und Spieltage und -zeiten, deine Einheiten, die laufende Einheit, deine Testergebnisse, die Referenztabelle des Pendellaufs oder die Normen, die du sehen willst (Männer oder Frauen), in der Leichtathletik deine Wettkämpfe (Tag, Disziplin, Name, Uhrzeit und deine Leistung) und deine Ziele (die Norm einer Meisterschaft oder ein eigenes Ziel) sowie Links zu Videos deines Trainers, die du bei einer Übung speicherst</td><td>Deine Woche rund um das Spiel oder deine Wettkämpfe planen, dir die Punkte geben und deine Fortschritte zeigen. Wenn du es entfernst, bleiben Profil, Leistungen und Wettkämpfe erhalten, falls du zurückkommst; sie werden mit „Alles löschen“ gelöscht.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Lernen: deine Prüfungen (Fach, Datum, Themen, Schwierigkeit und Note), deine Aufgaben und Abgaben und dein Lernplan</td><td>Das Lernen bis zu jeder Prüfung verteilen und deine Abgaben berücksichtigen.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Die Gewohnheiten, die du loswerden willst (bis zu 3), und was du dazu einträgst (wann, wo und wie du dich gefühlt hast)</td><td>Die 66-Tage-Challenges und dein Plan für den Moment, in dem es passiert.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Benachrichtigungen: deine Erinnerungen (was du schreibst, Uhrzeit und Tage), welche Hinweise du willst (Aufgaben, Schlafenszeit, längere Abwesenheit) und der letzte Tag, an dem du die App geöffnet hast</td><td>Dich an das erinnern, was du wählst, zur gewählten Uhrzeit, und erkennen, ob du länger nicht da warst.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Spielfortschritt: Stadt, Punkte, Erfolge und Haustiere (und die Namen, die du ihnen gibst)</td><td>Das Spiel.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Sprache der App (Spanisch, Englisch, Portugiesisch, Französisch, Italienisch oder Deutsch), der gewählte Hintergrund, ob du den Sprach-Coach willst, und was du schon gesehen hast (das Begrüßungsvideo, die Feiern und diese Hinweise)</td><td>Dir die App in deiner Sprache und mit deinem Hintergrund zeigen und dir nichts zweimal zeigen.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Sicherung: der Tag der letzten Sicherung und ob du die Sonntags-Erinnerung willst</td><td>Dir sagen, wann du die letzte gespeichert hast, und dich daran erinnern. Die Sicherung selbst bewahrst du auf, wo du willst.</td><td class="where">Dein Handy</td></tr>
+        <tr><td>Premium: der Tag, an dem du die App zu nutzen begonnen hast, ob du den Premium-Hinweis schon gesehen hast und ob du dich angemeldet hast</td><td>Dir einmalig, an Tag 16, zeigen, dass Premium kommt, und dir bei Anmeldung den Gründerpreis sichern. Die App fragt nicht nach deiner E-Mail-Adresse: Wenn du willst, dass wir dir schreiben, schickst du sie uns selbst (siehe „Premium und Zahlungen“).</td><td class="where">Dein Handy</td></tr>
+      </tbody>
+    </table>
+    <p>Einige dieser Daten sind Gesundheitsdaten (Gelenkbeschwerden, Schlaf, deine Fitness und der Grund „Krankheit“ im Ruhemodus). Die App speichert nur, was du einträgst: Sie misst deinen Schlaf nicht und bewertet ihn nicht wie eine Ärztin oder ein Arzt. Deshalb sendet YShabit sie nirgendwohin. Die Gesundheitsfragen am Anfang werden nicht gespeichert: Sie dienen nur dazu, dir in dem Moment einen Hinweis zu zeigen.</p>
+    <p><b>Sprach-Coach:</b> Wenn du ihn einschaltest, spricht die Sprachausgabe deines Handys, meist die von Google, die Trainingssätze (zum Beispiel „90 Sekunden Pause“). YShabit gibt ihr den Satz nur innerhalb des Handys weiter und sendet nichts. Mit heruntergeladener Stimme, dem Normalfall, funktioniert es ohne Internet; nutzt deine Sprachausgabe Online-Stimmen, hängt das von ihren eigenen Einstellungen und Bedingungen ab.</p>
+    <p>Die Daten bleiben auf deinem Handy, bis du sie in der App löschst oder die App deinstallierst.</p>
+    <!-- Solo para la 1.1 (prueba cerrada de Google Play, versión 36): se quita cuando ya nadie pueda tenerla. -->
+    <p><b>Wenn du noch Version 1.1 hast</b> (die vorherige, die bei Google Play getestet wird), speichert sie zusätzlich dein Geschlecht, das nur zur Auswahl der Bewertungstabellen des Polizei-Programms dient, das gewählte Programm und die Ergebnisse seiner Tests (um deine Tempi und Noten zu berechnen), und hat Knöpfe, die die offiziellen Ausschreibungen der spanischen Polizei im BOE und auf der Website des spanischen Innenministeriums öffnen. Version 2 hat dieses Programm nicht mehr: Beim Update löscht die App dein Geschlecht und diese Tests automatisch und stellt dich auf Hypertrophie im selben Level um.</p>
+  </section>
+
+  <section id="no-hace">
+    <h2>Was YShabit nicht tut</h2>
+    <ul class="no">
+      <li>Sie verlangt kein Konto und keine Anmeldung.</li>
+      <li>Sie sendet deine Daten an keinen Server: Sie hat keine Server.</li>
+      <li>Sie zeigt keine Werbung und nutzt keine Analyse, keine Absturzberichte und keine Tools von Drittanbietern, die Daten sammeln.</li>
+      <li>Sie verkauft, vermietet und teilt deine Daten mit niemandem.</li>
+      <li>Sie nutzt weder deinen Standort noch Kamera, Mikrofon, Kontakte oder Health Connect.</li>
+      <li>Sie nutzt deine Einträge weder für ein Profil über dich noch zum Trainieren künstlicher Intelligenz.</li>
+    </ul>
+  </section>
+
+  <section id="premium">
+    <h2>Premium und Zahlungen</h2>
+    <p>Heute ist YShabit kostenlos und vollständig: <b>Jetzt wird nichts berechnet.</b> Später wird sie kostenpflichtig, und zwar so:</p>
+    <ul>
+      <li><b>Testzeitraum:</b> Neue Nutzer bekommen 16 Tage kostenlos zum Testen. Danach braucht man Premium, um die App zu nutzen.</li>
+      <li><b>Premium:</b> 3,99 € im Monat oder 29,99 € im Jahr.</li>
+      <li><b>Gründerpreis:</b> Wenn du dich in der App anmeldest, bevor Kosten anfallen, 2,99 € im Monat oder 24,99 € im Jahr, solange du abonniert bleibst, und 1 Sportpaket geschenkt.</li>
+      <li><b>Sportpakete:</b> je 2,99 €, einmalige Zahlung. Sie brauchen ein aktives Premium: Kündigst du, wird das Paket gesperrt und kommt zurück, wenn du wieder abonnierst.</li>
+      <li><b>Wenn du die App schon kostenlos genutzt hast:</b> Wir sagen dir in der App 7 Tage vorher Bescheid, bevor Kosten anfallen.</li>
+      <li><b>Bezahlung:</b> über Google Play, das Abrechnung, Verlängerungen und Kündigung verwaltet.</li>
+    </ul>
+    <p>Um dich über den Beginn der Kosten zu informieren und dir den Gründerpreis zu sichern, gibt es zwei Möglichkeiten, beide freiwillig:</p>
+    <ul>
+      <li><b>„Ja, sag mir Bescheid“:</b> Wir nutzen die Benachrichtigungen der App. Wir fragen keine Daten ab, und deine Anmeldung bleibt auf deinem Handy.</li>
+      <li><b>„Schreib mir lieber per E-Mail“:</b> Deine E-Mail-App öffnet sich mit einer fertigen Nachricht an <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>. Die App sendet nichts: Nur wenn du diese E-Mail abschickst, erhalten wir deine Adresse und was du hineinschreibst.</li>
+    </ul>
+    <p>Wenn du uns wegen Premium per E-Mail schreibst:</p>
+    <ul>
+      <li><b>Wofür:</b> nur um dir mitzuteilen, dass YShabit kostenpflichtig wird, und dir deinen Gründerpreis zu nennen. Wir schicken dir keine Werbung für anderes.</li>
+      <li><b>Rechtsgrundlage:</b> deine Einwilligung, die du mit dem Senden der E-Mail gibst (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit widerrufen, indem du uns schreibst.</li>
+      <li><b>Wie lange:</b> bis wir dir mitgeteilt haben, dass Kosten anfallen; danach löschen wir deine Adresse. Wenn du uns vorher um Löschung bittest, löschen wir sie.</li>
+      <li><b>Wer sie sieht:</b> nur der Verantwortliche. Wir verkaufen oder teilen sie nicht, und wenn wir mehreren Personen schreiben, stehen sie in Blindkopie. Die E-Mails liegen im Gmail-Konto des Verantwortlichen, einem Dienst von Google, der sie nach seinen Bedingungen auf Servern außerhalb der Europäischen Union speichern kann.</li>
+      <li><b>Alter:</b> nur ab 14 Jahren.</li>
+      <li><b>Deine Rechte:</b> Du kannst verlangen, deine Adresse einzusehen, zu berichtigen oder zu löschen, oder ihrer Nutzung widersprechen, indem du an <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a> schreibst.</li>
+    </ul>
+    <p>Bevor irgendetwas bezahlt werden kann, wird diese Erklärung beschreiben, welche Daten Google Play bei Käufen verarbeitet.</p>
+  </section>
+
+  <section id="permisos">
+    <h2>Berechtigungen auf dem Handy</h2>
+    <table class="stack">
+      <thead><tr><th>Berechtigung</th><th>Wofür YShabit sie nutzt</th></tr></thead>
+      <tbody>
+        <tr><td>Benachrichtigungen</td><td>Dich an Aufgaben und Pläne, deine Erinnerungen, Trainingspausen, das Ende deiner Meditation oder eines Impulses, die Sonntagssicherung und längere Abwesenheit erinnern (die letzten beiden lassen sich abschalten) sowie, wenn du willst, an die Schlafenszeit und den Start von Premium. Die Benachrichtigungen werden auf dem Handy selbst erstellt.</td></tr>
+        <tr><td>Wecker und Erinnerungen (optional)</td><td>Damit diese Benachrichtigungen pünktlich kommen. Du schaltest es in der App ein, wenn du willst.</td></tr>
+        <tr><td>Beim Start ausführen</td><td>Benachrichtigungen nach einem Neustart des Handys neu planen.</td></tr>
+        <tr><td>Vibration und aktiv bleiben</td><td>Bei Benachrichtigungen vibrieren und sie auch bei ausgeschaltetem Bildschirm zustellen. Während der Tests und Timer der Sportpakete lässt die App den Bildschirm an, solange sie geöffnet ist.</td></tr>
+        <tr><td>Internetzugriff</td><td>Gehört zur technischen Grundlage der App. YShabit nutzt ihn weder zum Senden noch zum Empfangen deiner Daten.</td></tr>
+      </tbody>
+    </table>
+    <p>„Benachrichtigungen prüfen“ (unter Säulen › Hinweise) schaut nur, wie diese Berechtigungen stehen, ob Android bei der App Akku spart und welche Marke, welches Modell und welche Android-Version dein Handy hat, um dir die passenden Schritte zu zeigen. Es wird weder gespeichert noch gesendet.</p>
+    <p class="note">Benachrichtigungen zeigen den Text deiner Erinnerung oder Aufgabe, auch bei gesperrtem Handy, außer du blendest Benachrichtigungsinhalte in den Android-Einstellungen aus. Wenn du etwas Privates einträgst, schreib es so, dass nur du es verstehst.</p>
+  </section>
+
+  <section id="copias">
+    <h2>Sicherungen</h2>
+    <p>Wenn auf deinem Handy die Google-Sicherung aktiviert ist, kann Android die Daten von YShabit in die Sicherung deines Google-Kontos aufnehmen, um sie auf einem neuen Handy wiederherzustellen. Diese Sicherung verwaltet Google nach seinen eigenen Bedingungen und seiner Datenschutzerklärung; der Entwickler von YShabit hat keinen Zugriff darauf. Du kannst sie in den Android-Einstellungen im Bereich Sicherung ausschalten.</p>
+    <p>Unter Profil › Sicherung kannst du <b>eine Sicherung in einer Datei speichern</b> (yshabit-copia-JJJJ-MM-TT.json) oder sie als Text kopieren. Beim Speichern zeigt Android das Teilen-Menü und <b>du entscheidest, wo sie gespeichert wird</b>: in Dateien, in deinem Google Drive, per E-Mail an dich selbst… Die Sicherung enthält alle deine Daten: Bewahre sie an einem Ort auf, den nur du siehst. YShabit lädt sie nirgendwohin hoch, der Entwickler sieht sie nicht, und einmal gespeichert liegt sie in deiner Hand und unterliegt den Bedingungen des gewählten Ortes.</p>
+    <p>Unter Charakter › Teilen kannst du <b>ein Bild erstellen</b> mit deinem Charakter, deiner Serie, deiner Stadt, einem Rekord, deiner Woche oder deiner Spielerkarte. Das Bild entsteht auf deinem Handy und verlässt es nur, wenn du es teilst: Android zeigt dir sein Teilen-Menü und <b>du entscheidest, mit wem und wo</b>. Es enthält deinen Namen und die Daten, die darauf zu sehen sind; bevor du es teilst, siehst du es vollständig. YShabit lädt es nirgendwohin hoch und der Entwickler erhält es nicht.</p>
+    <p>Wenn du ein <b>YShabit-Widget</b> auf deinen Startbildschirm legst, zeigt es deine Power, dein Level, deine heutigen Aufgaben und deine Serien – wer auf deinen Bildschirm schaut, sieht sie also. Die angezeigten Daten speichert die App auf deinem Handy; nichts verlässt es. Medikamente erscheinen nie im Widget. Wenn du eine Aufgabe mit dem Button „Erledigt“ abhakst, wird sie beim Öffnen der App eingetragen. Zum Entfernen halte es gedrückt und wähle Entfernen.</p>
+    <p>Zum Laden wählst du die Datei in der App aus. Vor dem Laden prüft die App, ob es eine Sicherung von YShabit ist, und fragt nach Bestätigung, weil sie deine Daten ersetzt. Wenn du willst, erinnert dich die App sonntags um 20:00 mit einer Benachrichtigung des Handys daran; du kannst das abschalten.</p>
+  </section>
+
+  <section id="enlaces">
+    <h2>Links zu anderen Websites</h2>
+    <p>Einige Knöpfe öffnen Websites in deinem Browser: die Videosuche zu jeder Übung auf YouTube, die Hilfe von dontkillmyapp.com, damit Benachrichtigungen auf deiner Handymarke nicht verspätet kommen, die Quellen der Sportpakete (Studien auf PubMed und anderen wissenschaftlichen Websites sowie die offiziellen Bestimmungen der Leichtathletikverbände mit den Normen jeder Meisterschaft) und Links zu Videos, die du bei einer Übung speicherst (sie öffnen sich nur, wenn du sie antippst). Damit verlässt du YShabit, und es gelten die Bedingungen und Datenschutzerklärungen dieser Websites.</p>
+    <p>Die Normen der Leichtathletik-Meisterschaften in der App stammen aus den offiziellen Bestimmungen der Real Federación Española de Atletismo (RFEA), von European Athletics und World Athletics; jede hat ihren Link und das Abrufdatum. YShabit ist keine offizielle App dieser Verbände: Die Normen ändern sich jede Saison und haben weitere Bedingungen (Fristen, Wind, Bahnart), prüfe sie also immer an der offiziellen Quelle.</p>
+    <p><b>Diese Seite</b> wird auf GitHub Pages gehostet und nutzt weder Cookies noch Statistiken noch Ressourcen anderer Websites. Wie jeder Server kann GitHub technische Daten des Besuchs (zum Beispiel deine IP-Adresse) aus Sicherheitsgründen protokollieren, gemäß seiner <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a>.</p>
+  </section>
+
+  <section id="derechos">
+    <h2>Deine Rechte und wie du deine Daten löschst</h2>
+    <ul>
+      <li><b>Deine Daten ansehen und mitnehmen:</b> unter Profil › Sicherung „Sicherung in einer Datei speichern“ (oder als Text kopieren).</li>
+      <li><b>Alles löschen:</b> im Profil „Alles löschen“. Auch das Deinstallieren der App löscht ihre Daten vom Handy.</li>
+      <li><b>Berichtigen:</b> Ändere, was du willst, direkt in der App.</li>
+    </ul>
+    <p>Da der Entwickler die Daten der App nicht hat, kann er sie nicht für dich einsehen, berichtigen oder löschen: All das steuerst du selbst in der App. Wenn du uns per E-Mail geschrieben hast, haben wir deine Adresse: Bitte uns jederzeit, sie dir zu zeigen oder zu löschen. Bei Fragen schreib an <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>. Wenn du meinst, dass etwas gegen das Datenschutzrecht verstößt, kannst du dich bei der <a href="https://www.aepd.es/">spanischen Datenschutzbehörde (AEPD)</a> (www.aepd.es) beschweren.</p>
+  </section>
+
+  <section id="menores">
+    <h2>Minderjährige</h2>
+    <p>YShabit ist für Personen ab 13 Jahren gedacht. Die Sportpakete (Fußball, Wasserball, Basketball und Leichtathletik) sind nur für Personen ab 18: Du bestätigst das beim Aktivieren jedes Pakets, weil sie Übungen und Tests mit maximaler Intensität enthalten. Die App erhebt von niemandem Daten, auch nicht von Minderjährigen. Um uns per E-Mail zu schreiben und dich so für den Premium-Hinweis anzumelden, musst du mindestens 14 Jahre alt sein. Wenn du minderjährig bist, nutze die App mit Wissen deiner Mutter, deines Vaters oder deines Vormunds.</p>
+  </section>
+
+  <section id="seguridad">
+    <h2>Sicherheit</h2>
+    <p>Die Daten liegen im privaten Bereich, den Android jeder App zuweist und den andere Apps nicht lesen können. Wer dein entsperrtes Handy hat, kann YShabit öffnen, also schütze es mit einer Bildschirmsperre.</p>
+  </section>
+
+  <section id="cambios">
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Wenn sich diese Erklärung ändert, wird das Datum oben aktualisiert. Bei wichtigen Änderungen zeigt dir die App sie, bevor es weitergeht.</p>
+    <p>In der App findest du diesen Text zusammen mit den Gesundheitshinweisen unter Profil, „Datenschutz und Hinweise“.</p>
+  </section>
+</main>
+
+<footer>YShabit · Datenschutzerklärung · Zuletzt aktualisiert: 12. Dezember 2026</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité de YShabit</title>
+<meta name="description" content="Politique de confidentialité de l'appli YShabit pour Android : tes données sont enregistrées uniquement sur ton téléphone.">
+<style>
+/* VOICE: formal y tranquilo, un documento legal bien compuesto, sin adornos.
+   IDEA: la ficha de un móvil: todo lo tuyo dentro de la pantalla, nada que salga hacia fuera.
+   PICTURE: un móvil con tus datos dentro y un servidor tachado que no existe.
+   COLOUR and TYPE: el azul noche y el hielo de YShabit; Plus Jakarta Sans para títulos, Inter para el texto.
+   LAYOUT: conclusión y dibujo arriba, índice en una fila y secciones en una columna de lectura. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f6f8fc,#0b0e26);--card:light-dark(#ffffff,#141842);--ink:light-dark(#141936,#e9eefb);
+  --mut:light-dark(#4b5374,#aab5d4);--line:light-dark(#dce3f1,#272c58);--acc:light-dark(#2b5cc2,#9ec1ff);
+  --soft:light-dark(#e8effc,#1b2156);--no:light-dark(#b4344b,#ff8fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{padding:clamp(32px,5vw,64px) 0 clamp(20px,3vw,32px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1,h2{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.2;font-weight:700;margin:0 0 10px}
+.meta{color:var(--mut);font-size:14px;margin:12px 0 22px}
+.lead{font-size:19px;line-height:1.5;margin:0}
+.lead b{color:var(--acc)}
+.fig{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:13.5px;color:var(--mut);margin-top:8px;text-align:center}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px 0;border-block:1px solid var(--line);margin-bottom:8px;scrollbar-width:thin}
+nav.scroll a{flex:none;font-size:14px;text-decoration:none;color:var(--ink);background:var(--soft);padding:8px 14px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+nav.scroll a:hover{color:var(--acc)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+main section{padding:28px 0;border-bottom:1px solid var(--line)}
+main section:last-child{border-bottom:0}
+main p,main li{max-width:70ch}
+main p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2em}
+li{margin:4px 0}
+.no li::marker{content:"✕  ";color:var(--no);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 14px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:13.5px;color:var(--mut);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+.where{white-space:nowrap;color:var(--acc);font-weight:600}
+.note{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:15px;max-width:70ch}
+footer{color:var(--mut);font-size:14px;padding:28px 0 48px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.2em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;white-space:normal;color:var(--mut);font-weight:500;font-size:12.5px}}
+@media(prefers-reduced-motion:no-preference){.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pulse{50%{opacity:.55}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="hero">
+    <div>
+      <h1>Politique de confidentialité de YShabit</h1>
+      <p class="meta">Dernière mise à jour : 12 décembre 2026 · Appli YShabit pour Android</p>
+      <p class="meta idiomas"><a href="./" hreflang="es" lang="es">Español</a> · <a href="privacidad-pt.html" hreflang="pt" lang="pt">Português</a> · <b>Français</b> · <a href="privacidad-it.html" hreflang="it" lang="it">Italiano</a> · <a href="privacidad-de.html" hreflang="de" lang="de">Deutsch</a><br><i>Traduction : en cas de doute, la version espagnole fait foi.</i></p>
+      <p class="lead">YShabit enregistre tout ce que tu notes <b>uniquement sur ton téléphone</b>. Elle n'a ni comptes ni serveurs, n'affiche pas de publicité et n'utilise ni outils d'analyse ni traceurs. Le développeur ne reçoit aucune donnée de l'appli : seulement ton adresse e-mail, si tu décides de lui écrire (par exemple, pour être prévenu de Premium). Rien n'est vendu ni partagé.</p>
+    </div>
+    <figure class="fig" aria-label="Tes données restent dans le téléphone ; YShabit n'a pas de serveurs">
+      <svg viewBox="0 0 420 300" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a6e"/><stop offset="1" stop-color="#0d1030"/></linearGradient>
+        </defs>
+        <ellipse cx="118" cy="284" rx="82" ry="9" fill="currentColor" opacity=".08"/>
+        <rect x="42" y="14" width="152" height="266" rx="26" fill="#0b0e26" stroke="#3a4182" stroke-width="2"/>
+        <rect x="52" y="34" width="132" height="230" rx="16" fill="url(#scr)"/>
+        <rect x="98" y="22" width="40" height="5" rx="2.5" fill="#3a4182"/>
+        <g font-family="Inter,system-ui,sans-serif" font-size="11" fill="#e9eefb">
+          <g><rect x="62" y="48" width="112" height="26" rx="9" fill="#9ec1ff" opacity=".2"/><text x="72" y="65">Tâches et horaires</text></g>
+          <g><rect x="62" y="80" width="112" height="26" rx="9" fill="#6fc3df" opacity=".2"/><text x="72" y="97">Sport et tests</text></g>
+          <g><rect x="62" y="112" width="112" height="26" rx="9" fill="#b4a5f5" opacity=".22"/><text x="72" y="129">Études et défis</text></g>
+          <g><rect x="62" y="144" width="112" height="26" rx="9" fill="#f0a6ca" opacity=".22"/><text x="72" y="161">Rappels</text></g>
+          <g><rect x="62" y="176" width="112" height="26" rx="9" fill="#5be3a8" opacity=".2"/><text x="72" y="193">Ville et personnage</text></g>
+        </g>
+        <g transform="translate(118 236)"><circle r="15" fill="#5be3a8" opacity=".18" class="pulse"/><path d="M-6 0 l4 5 l9 -10" fill="none" stroke="#5be3a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <path d="M206 148 H282" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 6"/>
+        <g transform="translate(244 148)"><circle r="13" fill="var(--card,#fff)" stroke="#ff6b85" stroke-width="2"/><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#ff6b85" stroke-width="2.4" stroke-linecap="round"/></g>
+        <g transform="translate(300 96)" opacity=".55">
+          <rect width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="38" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <rect y="76" width="92" height="30" rx="7" fill="none" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="15" r="3" fill="currentColor"/><circle cx="16" cy="53" r="3" fill="currentColor"/><circle cx="16" cy="91" r="3" fill="currentColor"/>
+          <path d="M-6 -8 L98 114" stroke="#ff6b85" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <text x="346" y="236" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="currentColor" opacity=".75">Serveurs de YShabit :</text>
+        <text x="346" y="254" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="currentColor">aucun</text>
+      </svg>
+      <figcaption>Tout reste dans le téléphone. Il n'y a nulle part où l'envoyer.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+  <a href="#responsable">Responsable</a>
+  <a href="#datos">Ce qui est enregistré</a>
+  <a href="#no-hace">Ce qu'elle ne fait pas</a>
+  <a href="#premium">Premium et paiements</a>
+  <a href="#permisos">Autorisations</a>
+  <a href="#copias">Sauvegardes</a>
+  <a href="#enlaces">Liens</a>
+  <a href="#derechos">Tes droits</a>
+  <a href="#menores">Mineurs</a>
+  <a href="#seguridad">Sécurité</a>
+  <a href="#cambios">Modifications</a>
+</nav>
+
+<main>
+  <section id="responsable">
+    <h2>Qui est le responsable</h2>
+    <p>Le responsable de l'appli est <b>Sergio García Afonso</b>, qui la publie sur Google Play sous le nom de développeur « YShabit ». Pour toute question sur la confidentialité, écris à <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>.</p>
+    <p>YShabit ne collecte pas de données : ce que tu notes est enregistré et géré par ton propre téléphone. Le responsable ne traite des données personnelles que si tu lui écris par e-mail, par exemple pour t'inscrire à l'avis Premium ou pour poser une question (voir <a href="#premium">Premium et paiements</a>).</p>
+    <p><b>Si tu nous écris pour proposer une idée, signaler un bug ou poser une question</b> (par exemple depuis Profil › Aide-moi à améliorer), l'appli n'envoie rien : elle ouvre ta messagerie avec le message commencé et tu décides de ce que tu écris et si tu l'envoies. Si tu l'envoies, nous recevons ton adresse et ce que tu racontes, et nous l'utilisons uniquement pour te répondre et améliorer l'appli (base légale : ton consentement, que tu donnes en nous écrivant ; article 6.1.a du RGPD). Nous ne le partageons avec personne, ne le croisons avec rien de l'appli, et le supprimons quand ce n'est plus nécessaire pour te répondre, ou avant si tu le demandes. C'est conservé dans le compte Gmail du responsable, comme expliqué dans <a href="#premium">Premium et paiements</a>. Si tu as moins de 14 ans, demande à ta mère, ton père ou ton tuteur de nous écrire. Tu n'as pas besoin de nous parler de ta santé.</p>
+  </section>
+
+  <section id="datos">
+    <h2>Ce que l'appli enregistre sur ton téléphone</h2>
+    <p>Pour fonctionner, YShabit enregistre dans le stockage privé de l'appli, sur ton téléphone, les éléments suivants :</p>
+    <table class="stack">
+      <thead><tr><th>Donnée</th><th>À quoi elle sert</th><th>Où elle est</th></tr></thead>
+      <tbody>
+        <tr><td>Prénom ou pseudo et personnage choisi</td><td>T'appeler par ton prénom et dessiner ton personnage.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Niveau, jours d'entraînement, si tu as une salle, si tu as mal aux genoux ou à d'autres articulations, et les charges et répétitions que tu notes</td><td>Préparer tes séances et te dire quand augmenter la charge.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Horaires (réveil, coucher, hygiène, études), tâches et ce que tu accomplis</td><td>Placer ta journée sur la ligne du temps et te donner des points.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Plan de la semaine et tes propres plans (ce que tu écris et à quelle heure)</td><td>Organiser tes journées à l'avance et te prévenir avant chaque chose.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Tes propres habitudes (nom, jours, heure, version minimale) et leurs séries</td><td>Les placer dans ta journée, te donner leurs points et te prévenir si tu le demandes.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Mode repos : le motif que tu choisis (maladie, vacances ou autre) et ses dates</td><td>Que ces jours ne retirent pas de points ni ne cassent tes séries, et mettre en pause les notifications de tâches. Les rappels continuent de te prévenir.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Sommeil : l'heure à laquelle tu te couches et te lèves, si tu la notes</td><td>Te donner des points si tu dors de 7 à 9 heures (et t'en retirer quelques-uns si tu dors moins de 7) et compter tes nuits de suite. Chaque nuit s'efface toute seule au bout de 90 jours.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Méditer : les minutes de méditation de chaque jour et la méditation en cours</td><td>Te montrer ta semaine, te donner les points de Mental et te prévenir à la fin.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Packs de sport (football, water-polo, basket et athlétisme), si tu les actives : le fait que tu as confirmé avoir 18 ans ou plus, ton poste (en athlétisme, tes spécialités et les jours où tu t'entraînes deux fois ; au football, les jours d'entraînement avec ton équipe où tu t'entraînes aussi de ton côté), ton niveau, où tu t'entraînes (si tu as une piscine, ou si tu fais la musculation à la maison ou en salle), tes jours et heures d'entraînement et de match, les séances que tu fais, celle en cours, tes performances aux tests, le barème de référence du test navette ou les minima que tu choisis de voir (hommes ou femmes), en athlétisme tes compétitions (jour, épreuve, nom, heure et ta performance) et tes objectifs (le minima d'un championnat ou un objectif que tu fixes), et les liens vers les vidéos de ton préparateur que tu enregistres pour chaque exercice</td><td>Préparer ta semaine autour du match ou de tes compétitions, te donner leurs points et te montrer tes progrès. Si tu le retires, ton profil, tes performances et tes compétitions restent au cas où tu reviendrais ; ils s'effacent avec « Tout effacer ».</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Études : tes examens (matière, date, chapitres, difficulté et note), tes devoirs et rendus, et ton plan d'étude</td><td>Répartir l'étude jusqu'à chaque examen et tenir compte de tes rendus.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Les habitudes dont tu veux te débarrasser (jusqu'à 3) et ce que tu notes à leur sujet (quand, où et comment tu te sentais)</td><td>Les défis de 66 jours et ton plan pour quand ça arrive.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Notifications : tes rappels (ce que tu écris, l'heure et les jours), les notifications que tu veux (tâches, heure du coucher, si tu n'es pas venu depuis quelques jours) et le dernier jour où tu as ouvert l'appli</td><td>Te prévenir de ce que tu choisis, à l'heure que tu choisis, et savoir si tu n'es pas venu depuis quelques jours.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Progression du jeu : ville, points, succès et compagnons (et le nom que tu leur donnes)</td><td>Le jeu.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Langue de l'appli (espagnol, anglais, portugais, français, italien ou allemand), le fond d'écran choisi, si tu veux le coach vocal et ce que tu as déjà vu (la vidéo de bienvenue, les célébrations et ces avis)</td><td>T'afficher l'appli dans ta langue et avec ton fond d'écran, et ne pas te remontrer ce que tu as déjà vu.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Sauvegarde : le jour de la dernière copie et si tu veux le rappel du dimanche</td><td>Te dire quand tu as fait la dernière et te le rappeler. La copie elle-même, c'est toi qui la ranges où tu veux.</td><td class="where">Ton téléphone</td></tr>
+        <tr><td>Premium : le jour où tu as commencé à utiliser l'appli, si tu as déjà vu l'avis Premium et si tu t'es inscrit</td><td>Te montrer une seule fois, le jour 16, que Premium arrive et, si tu t'inscris, te réserver le prix fondateur. L'appli ne te demande pas ton e-mail : si tu veux qu'on t'écrive, c'est toi qui nous l'envoies (voir « Premium et paiements »).</td><td class="where">Ton téléphone</td></tr>
+      </tbody>
+    </table>
+    <p>Certaines de ces données concernent la santé (les gênes articulaires, le sommeil, ta condition physique et le motif « maladie » du mode repos). L'appli enregistre seulement ce que tu notes : elle ne mesure pas ton sommeil et ne l'évalue pas comme un médecin. C'est pourquoi YShabit ne les envoie nulle part. Les questions de santé du début ne sont pas enregistrées : elles servent seulement à t'afficher un avertissement à ce moment-là.</p>
+    <p><b>Coach vocal :</b> si tu l'actives, les phrases de l'entraînement (par exemple « Repose-toi 90 secondes ») sont dites par le moteur de synthèse vocale de ton téléphone, en général celui de Google. YShabit lui transmet seulement la phrase à l'intérieur du téléphone et n'envoie rien. Avec la voix téléchargée, ce qui est le cas habituel, ça marche sans internet ; si ton moteur vocal utilise des voix en ligne, cela dépend de ses propres réglages et conditions.</p>
+    <p>Les données restent sur ton téléphone jusqu'à ce que tu les effaces depuis l'appli ou que tu la désinstalles.</p>
+    <!-- Solo para la 1.1 (prueba cerrada de Google Play, versión 36): se quita cuando ya nadie pueda tenerla. -->
+    <p><b>Si tu as encore la version 1.1</b> (la précédente, en test sur Google Play), en plus de ce qui précède elle enregistre ton sexe, qui sert uniquement à choisir les barèmes du programme Police, le programme choisi et les résultats de ses tests (pour calculer tes allures et tes notes), et elle a des boutons qui ouvrent les règlements officiels de la Police espagnole au BOE et sur le site du ministère de l'Intérieur espagnol. La version 2 n'a plus ce programme : lors de la mise à jour, l'appli efface toute seule ton sexe et ces tests et te fait passer en Hypertrophie à ton niveau.</p>
+  </section>
+
+  <section id="no-hace">
+    <h2>Ce que YShabit ne fait pas</h2>
+    <ul class="no">
+      <li>Elle ne te demande pas de créer un compte ni de te connecter.</li>
+      <li>Elle n'envoie tes données à aucun serveur : elle n'a pas de serveurs.</li>
+      <li>Elle n'affiche pas de publicité et n'utilise ni outils d'analyse, ni rapports de plantage, ni outils tiers qui collectent des données.</li>
+      <li>Elle ne vend, ne loue et ne partage tes données avec personne.</li>
+      <li>Elle n'utilise pas ta position, l'appareil photo, le micro, tes contacts ni Health Connect.</li>
+      <li>Elle n'utilise pas ce que tu notes pour établir ton profil ni pour entraîner une intelligence artificielle.</li>
+    </ul>
+  </section>
+
+  <section id="premium">
+    <h2>Premium et paiements</h2>
+    <p>Aujourd'hui, YShabit est gratuite et complète : <b>rien n'est facturé pour l'instant.</b> Plus tard, elle deviendra payante, ainsi :</p>
+    <ul>
+      <li><b>Essai :</b> les nouveaux utilisateurs auront 16 jours d'essai gratuit. Ensuite, il faudra Premium pour utiliser l'appli.</li>
+      <li><b>Premium :</b> 3,99 € par mois ou 29,99 € par an.</li>
+      <li><b>Prix fondateur :</b> si tu t'inscris dans l'appli avant le début des paiements, 2,99 € par mois ou 24,99 € par an tant que tu restes abonné, et 1 pack de sport offert.</li>
+      <li><b>Packs de sport :</b> 2,99 € chacun, en paiement unique. Ils nécessitent Premium actif : si tu l'annules, le pack est bloqué, et il revient si tu te réabonnes.</li>
+      <li><b>Si tu utilisais déjà l'appli gratuitement :</b> on te préviendra dans l'appli 7 jours avant le début des paiements.</li>
+      <li><b>Comment payer :</b> via Google Play, qui gère la facturation, les renouvellements et l'annulation.</li>
+    </ul>
+    <p>Pour te prévenir du début des paiements et te réserver le prix fondateur, tu as deux options, toutes deux facultatives :</p>
+    <ul>
+      <li><b>« Oui, préviens-moi » :</b> on utilise les notifications de l'appli. On ne te demande aucune donnée et ton inscription reste sur ton téléphone.</li>
+      <li><b>« Je préfère que tu m'écrives par e-mail » :</b> ta messagerie s'ouvre avec un message déjà écrit pour <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>. L'appli n'envoie rien : nous ne recevons ton adresse et ce que tu y écris que si tu envoies cet e-mail.</li>
+    </ul>
+    <p>Si tu nous écris par e-mail pour Premium :</p>
+    <ul>
+      <li><b>Pourquoi :</b> uniquement pour te prévenir que YShabit devient payante et de ton prix fondateur. Nous ne t'enverrons pas de publicité pour autre chose.</li>
+      <li><b>Base légale :</b> ton consentement, que tu donnes en nous envoyant l'e-mail (article 6.1.a du RGPD). Tu peux le retirer quand tu veux en nous écrivant.</li>
+      <li><b>Combien de temps :</b> jusqu'à ce qu'on te prévienne du début des paiements ; ensuite, on supprime ton adresse. Si tu nous demandes de la supprimer avant, on la supprime.</li>
+      <li><b>Qui la voit :</b> seulement le responsable. Nous ne la vendons ni ne la partageons, et quand nous écrirons à plusieurs personnes, elles seront en copie cachée. Les e-mails sont conservés dans le compte Gmail du responsable, un service de Google, qui peut les stocker sur des serveurs hors de l'Union européenne selon ses conditions.</li>
+      <li><b>Âge :</b> seulement si tu as 14 ans ou plus.</li>
+      <li><b>Tes droits :</b> tu peux nous demander de voir, corriger ou supprimer ton adresse, ou t'opposer à son utilisation, en écrivant à <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>.</li>
+    </ul>
+    <p>Avant que quoi que ce soit puisse être payé, cette politique expliquera quelles données Google Play traite lors des achats.</p>
+  </section>
+
+  <section id="permisos">
+    <h2>Autorisations du téléphone</h2>
+    <table class="stack">
+      <thead><tr><th>Autorisation</th><th>À quoi YShabit l'utilise</th></tr></thead>
+      <tbody>
+        <tr><td>Notifications</td><td>Te prévenir de tes tâches et de tes plans, tes rappels, les pauses de l'entraînement, la fin de ta méditation ou d'une envie, la sauvegarde du dimanche et si tu n'as pas ouvert l'appli depuis quelques jours (ces deux-là peuvent être désactivées) et, si tu le demandes, l'heure du coucher et l'arrivée de Premium. Les notifications sont créées sur le téléphone lui-même.</td></tr>
+        <tr><td>Alarmes et rappels (facultatif)</td><td>Que ces notifications arrivent à l'heure exacte. C'est toi qui l'actives depuis l'appli, si tu veux.</td></tr>
+        <tr><td>Exécution au démarrage</td><td>Reprogrammer les notifications quand tu redémarres le téléphone.</td></tr>
+        <tr><td>Vibration et maintien actif</td><td>Vibrer avec les notifications et qu'elles arrivent même écran éteint. Pendant les tests et minuteurs des packs de sport, l'appli garde l'écran allumé tant qu'elle est ouverte.</td></tr>
+        <tr><td>Accès à internet</td><td>Il fait partie de la base technique de l'appli. YShabit ne l'utilise ni pour envoyer ni pour recevoir tes données.</td></tr>
+      </tbody>
+    </table>
+    <p>« Vérifier les notifications » (dans Piliers › Rappels) regarde seulement l'état de ces autorisations, si Android économise la batterie avec l'appli, ainsi que la marque, le modèle et la version d'Android de ton téléphone, pour te donner les bonnes étapes. Rien n'est enregistré ni envoyé.</p>
+    <p class="note">Les notifications affichent le texte de ton rappel ou de ta tâche, même téléphone verrouillé, sauf si tu masques le contenu des notifications dans les réglages Android. Si tu notes quelque chose de privé, écris-le de façon que toi seul le comprennes.</p>
+  </section>
+
+  <section id="copias">
+    <h2>Sauvegardes</h2>
+    <p>Si la sauvegarde Google est activée sur ton téléphone, Android peut inclure les données de YShabit dans la sauvegarde de ton compte Google pour les récupérer sur un nouveau téléphone. Cette sauvegarde est gérée par Google selon ses propres conditions et sa politique de confidentialité ; le développeur de YShabit n'y a pas accès. Tu peux la désactiver dans les réglages Android, rubrique sauvegarde.</p>
+    <p>Depuis Profil › Sauvegarde, tu peux <b>enregistrer une copie dans un fichier</b> (yshabit-copia-AAAA-MM-JJ.json) ou la copier sous forme de texte. À l'enregistrement, Android affiche son menu de partage et <b>c'est toi qui choisis où l'enregistrer</b> : dans Fichiers, sur ton Google Drive, en te l'envoyant par e-mail… La copie contient toutes tes données : garde-la dans un endroit que toi seul vois. YShabit ne l'envoie nulle part, le développeur ne la voit pas et, une fois enregistrée, elle est entre tes mains et soumise aux conditions de l'endroit que tu choisis.</p>
+    <p>Depuis Personnage › Partager, tu peux <b>créer une image</b> avec ton personnage, ta série, ta ville, un record, ta semaine ou ta carte de joueur. L’image est créée sur ton téléphone et n’en sort que si tu la partages : Android t’affiche son menu de partage et <b>tu choisis avec qui et où</b>. Elle contient ton nom et les données qu’on y voit ; avant de la partager, tu la vois en entier. YShabit ne l’envoie nulle part et le développeur ne la reçoit pas.</p>
+    <p>Si tu ajoutes un <b>widget YShabit</b> à ton écran d’accueil, il affiche ta Puissance, ton niveau, tes tâches du jour et tes séries : quiconque regarde ton écran les verra. Les données qu’il affiche sont enregistrées par l’app sur ton téléphone ; rien n’en sort. La médication n’apparaît jamais dans le widget. Si tu coches une tâche avec son bouton « Fait », elle est enregistrée à l’ouverture de l’app. Pour le retirer, appuie longuement dessus et choisis de le supprimer.</p>
+    <p>Pour la charger, tu choisis le fichier depuis l'appli. Avant de la charger, l'appli vérifie que c'est bien une copie de YShabit et te demande confirmation, car elle remplace tes données. Si tu veux, l'appli te le rappelle le dimanche à 20:00 par une notification du téléphone ; tu peux la désactiver.</p>
+  </section>
+
+  <section id="enlaces">
+    <h2>Liens vers d'autres sites</h2>
+    <p>Certains boutons ouvrent des sites dans ton navigateur : la recherche de vidéos de chaque exercice sur YouTube, l'aide de dontkillmyapp.com pour que les notifications ne soient pas retardées sur ta marque de téléphone, les sources des packs de sport (études sur PubMed et d'autres sites scientifiques, et les règlements officiels des fédérations d'athlétisme avec les minima de chaque championnat) et les liens vers les vidéos que tu enregistres pour un exercice (ils ne s'ouvrent que si tu les touches). En les ouvrant, tu quittes YShabit, et ce sont les conditions et la politique de confidentialité de ces sites qui s'appliquent.</p>
+    <p>Les minima des championnats d'athlétisme affichés par l'appli proviennent des règlements officiels de la Fédération royale espagnole d'athlétisme (RFEA), d'European Athletics et de World Athletics ; chacun indique son lien et la date de consultation. YShabit n'est l'appli officielle d'aucune d'entre elles : les minima changent chaque saison et ont d'autres conditions (délais, vent, type de piste), alors vérifie-les toujours à la source officielle.</p>
+    <p><b>Cette page</b> est hébergée sur GitHub Pages et n'utilise ni cookies, ni statistiques, ni ressources d'autres sites. Comme tout serveur, GitHub peut enregistrer des données techniques de la visite (par exemple ton adresse IP) pour des raisons de sécurité, selon sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a>.</p>
+  </section>
+
+  <section id="derechos">
+    <h2>Tes droits et comment effacer tes données</h2>
+    <ul>
+      <li><b>Voir et emporter tes données :</b> dans Profil › Sauvegarde, « Enregistrer la sauvegarde dans un fichier » (ou la copier sous forme de texte).</li>
+      <li><b>Tout effacer :</b> dans Profil, « Tout effacer ». Désinstaller l'appli efface aussi ses données du téléphone.</li>
+      <li><b>Les corriger :</b> modifie ce que tu veux directement dans l'appli.</li>
+    </ul>
+    <p>Comme le développeur n'a pas les données de l'appli, il ne peut ni les consulter, ni les corriger, ni les effacer pour toi : tout cela, c'est toi qui le contrôles depuis l'appli. Si tu nous as écrit par e-mail, nous avons bien ton adresse : demande-nous de la voir ou de la supprimer quand tu veux. Pour toute question, écris à <a href="mailto:ysflutter@gmail.com">ysflutter@gmail.com</a>. Si tu penses que quelque chose ne respecte pas la réglementation sur la protection des données, tu peux déposer une réclamation auprès de l'<a href="https://www.aepd.es/">Agence espagnole de protection des données</a> (www.aepd.es).</p>
+  </section>
+
+  <section id="menores">
+    <h2>Mineurs</h2>
+    <p>YShabit est conçue pour les personnes de 13 ans ou plus. Les packs de sport (football, water-polo, basket et athlétisme) sont réservés aux plus de 18 ans : tu le confirmes en activant chacun, car ils comportent des exercices et des tests à intensité maximale. L'appli ne collecte de données sur personne, y compris les mineurs. Pour nous écrire par e-mail et t'inscrire ainsi à l'avis Premium, tu dois avoir 14 ans ou plus. Si tu es mineur, utilise l'appli avec l'accord de ta mère, ton père ou ton tuteur.</p>
+  </section>
+
+  <section id="seguridad">
+    <h2>Sécurité</h2>
+    <p>Les données sont dans l'espace privé qu'Android attribue à chaque appli, que les autres applis ne peuvent pas lire. Quiconque a ton téléphone déverrouillé peut ouvrir YShabit : protège-le donc avec un verrouillage d'écran.</p>
+  </section>
+
+  <section id="cambios">
+    <h2>Modifications de cette politique</h2>
+    <p>Si cette politique change, la date ci-dessus sera mise à jour. Si le changement est important, l'appli te le montrera avant de continuer.</p>
+    <p>Dans l'appli, tu retrouves ce texte, avec les avertissements de santé, dans Profil, « Confidentialité et mentions ».</p>
+  </section>
+</main>
+
+<footer>YShabit · Politique de confidentialité · Dernière mise à jour : 12 décembre 2026</footer>
+</div>
+</body>
+</html>
